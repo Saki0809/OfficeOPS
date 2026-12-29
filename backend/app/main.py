@@ -27,7 +27,6 @@ allowed_origins = [
     "http://127.0.0.1:3000",
     "https://office-ops-67.vercel.app",
 ]
-]
 
 app.add_middleware(
     CORSMiddleware,
