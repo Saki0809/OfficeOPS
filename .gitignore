@@ -1,0 +1,28 @@
+# Secrets & local env
+.env
+backend/.env
+frontend/.env
+supervisor/.env
+eva_gateway/.env
+*.env.local
+
+# Local SQLite DB
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
